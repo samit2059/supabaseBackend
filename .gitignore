@@ -1,0 +1,14 @@
+# ---------------------------------------------
+# PRIVATE CREDENTIALS
+# Ignore your actual local environment variables
+# ---------------------------------------------
+.env
+.env.example
+# ---------------------------------------------
+# DEPENDENCIES / BUILD ARTIFACTS
+# Ignore files that can be rebuilt locally
+# ---------------------------------------------
+/node_modules
+/dist
+/build
+/generated/prisma
